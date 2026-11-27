@@ -182,3 +182,131 @@
 // resultat = esPalindrom(text);
 // console.log("El text '" + text + "' és un palíndrom? " + resultat); 
 
+// 19.11.- Crea una funció que rebi una cadena de caràcters i retorni aquesta cadena
+// codificada segons les següents regles:
+// ● Es posaran les paraules en l’ordre invers
+// ● Els caràcters que conformen les paraules també s’han d’invertir.
+// ● Les vocals que apareguin s’han de canviar pel seu número equivalent (a=1, e=2, i=3,
+// o=4 i u=5)
+// Per exemple, donada la frase “The cat is in the roof.”
+// Es retornarà això:
+// .f44r 2ht n3 s3 t1c 2hT
+
+// let frase = prompt("Introdueix una frase");
+
+// function codificarFrase(parametre1) {
+//     // Invertir l'ordre de les paraules
+//     let paraules = parametre1.split(' ').reverse();
+//     // Invertir els caràcters de cada paraula i substituir vocals
+//     let paraulesCodificades = paraules.map(paraula => {
+//         let paraulaInvertida = paraula.split('').reverse().join('');
+//         return paraulaInvertida.replace(/a/g, '1')
+//                                .replace(/e/g, '2')
+//                                .replace(/i/g, '3')
+//                                .replace(/o/g, '4')
+//                                .replace(/u/g, '5');
+//     });
+//     // Unir les paraules codificades en una sola cadena
+//     return paraulesCodificades.join(' ');
+// }
+
+// let resultat;
+// resultat = codificarFrase(frase);
+// console.log("Frase codificada: " + resultat);
+
+// 19.12.- Crea una funció que rep els tres paràmetres següents: 2 nombres i un dels següents valors "+", "-", "*", "/", "%", "pot" i retorni el resultat de l'operació realitzada. Fes servir la instrucció switch.
+
+// let num1 = Number(prompt("Introdueix el primer nombre"));
+// let num2 = Number(prompt("Introdueix el segon nombre"));
+// let operacio = prompt("Introdueix l'operació (+, -, *, /, %, pot)");
+
+// function calcular(num1, num2, operacio) {
+//     let resultat;
+//     switch (operacio) {
+//         case "+":
+//             resultat = num1 + num2;
+//             break;
+//         case "-":
+//             resultat = num1 - num2;
+//             break;
+//         case "*":
+//             resultat = num1 * num2;
+//             break;
+//         case "/":
+//             if (num2 !== 0) {
+//                 resultat = num1 / num2;
+//             } else {
+//                 return "Error: Divisió per zero";
+//             }
+//             break;
+//         case "%":
+//             if (num2 !== 0) {
+//                 resultat = num1 % num2;
+//             } else {
+//                 return "Error: Divisió per zero";
+//             }
+//             break;
+//         case "pot":
+//             resultat = Math.pow(num1, num2);
+//             break;
+//         default:
+//             return "Operació no vàlida";
+//     }
+//     return resultat;
+// }
+
+// let resultat;
+// resultat = calcular(num1, num2, operacio);
+// console.log("El resultat de l'operació és: " + resultat);
+
+// 19.13.- Crea una funció que rebi un nombre i retorni cert si aquest nombre és primer o fals en cas contrari. Per saber si un nombre és primer cal mirar si és divisible per algun dels nombres més petits que ell (menys l’u). Per exemple. Per saber si 11 és primer, miro si el residu de dividir 11 entre 2, 3, 4, 5, 6, 7, 8, 9 o 10 és 0. Si és 0 en algun cas, no és primer. (Nota: En realitat només cal provar si és divisible els n/2 nombres més petits que ell).
+
+// let numero = Number(prompt("Introdueix un nombre"));
+
+// function esNombrePrimer(parametre1) {
+//     if (parametre1 <= 1) {
+//         return false; // Els nombres menors o iguals a 1 no són primers
+//     }
+//     for (let i = 2; i <= Math.sqrt(parametre1); i++) {
+//         if (parametre1 % i === 0) {
+//             return false; // Si és divisible per algun nombre, no és primer
+//         }
+//     }
+//     return true; // Si no és divisible per cap nombre, és primer
+// }
+
+// let resultat;
+// resultat = esNombrePrimer(numero);
+// console.log("El nombre " + numero + " és primer? " + resultat);
+
+//19.14.- Crea una funció que donat un nombre N, retorni en una taula tots els nombres primers des d'1 fins a N. Fes servir la funció que has creat a l’exercici 19.13 per saber si el número és primer.
+
+// let n = Number(prompt("Introdueix un nombre N"));
+
+// function esNombrePrimer(parametre1) {
+//     if (parametre1 <= 1) {
+//         return false; // Els nombres menors o iguals a 1 no són primers
+//     }
+//     for (let i = 2; i <= Math.sqrt(parametre1); i++) {
+//         if (parametre1 % i === 0) {
+//             return false; // Si és divisible per algun nombre, no és primer
+//         }
+//     }
+//     return true; // Si no és divisible per cap nombre, és primer
+// }
+
+// function nombresPrimersFinsAN(n) {
+//     let primers = [];
+//     for (let i = 2; i <= n; i++) {
+//         if (esNombrePrimer(i)) {
+//             primers.push(i);
+//         }
+//     }
+//     return primers;
+// }
+
+// let resultat;
+// resultat = nombresPrimersFinsAN(n);
+// console.log("Els nombres primers des d'1 fins a " + n + " són: " + resultat);
+
+// 
