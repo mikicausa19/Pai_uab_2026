@@ -131,4 +131,54 @@
 // resultat = calcularSalari(horesTreballades, salariBrutHora);
 // console.log("El salari total és: " + resultat);
 
-// 
+// 19.8.- Fer una funció que, donat un any, retorni si és de traspàs o no. Un any és de traspàs si és divisible per 4 i no per 100, però sí si és divisible per 400. El valor retornat per la funció haurà de ser un valor booleà.
+
+// let any = Number(prompt("Introdueix un any"));
+
+// function esAnyTraspas(parametre1){
+//     if ((parametre1 % 4 === 0 && parametre1 % 100 !== 0) || (parametre1 % 400 === 0)) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
+
+// let resultat;
+// resultat = esAnyTraspas(any);
+// console.log("L'any " + any + " és de traspàs? " + resultat);
+
+// 19.9.- La funció Math.random() de JavaScript retorna un valor dins del rang [0,1) (0 inclòs, 1 no inclòs). La funció Math.floor(valor) ens retorna valor eliminant els decimals. Fent servir aquestes funcions, crear una funció que donats dos valors min i max ens calculi un nombre aleatori entre min i max, ambdòs inclosos.
+
+// let min = Number(prompt("Introdueix el valor mínim"));
+// let max = Number(prompt("Introdueix el valor màxim"));
+
+// function nombreAleatori(min, max) {
+//     return Math.floor(Math.random() * (max - min + 1)) + min;
+// }
+
+// let resultat;
+// resultat = nombreAleatori(min, max);
+// console.log("El nombre aleatori entre " + min + " i " + max + " és: " + resultat);
+
+// 19.10.- Crea una funció en la que donat un text, indiqui si és o no un palíndrom.
+// Exemples de palíndroms:
+// - "amad a la dama"
+// - "anna"
+// - "azuza"
+// - "3003"
+// - "1001001"
+
+// let text = prompt("Introdueix un text");
+
+// function esPalindrom(parametre1) {
+//     // Eliminar espais i convertir a minúscules
+//     let textNet = parametre1.replace(/\s+/g, '').toLowerCase();
+//     // Comprovar si és igual al seu revers
+//     let textRevers = textNet.split('').reverse().join('');
+//     return textNet === textRevers;
+// }
+
+// let resultat;
+// resultat = esPalindrom(text);
+// console.log("El text '" + text + "' és un palíndrom? " + resultat); 
+
