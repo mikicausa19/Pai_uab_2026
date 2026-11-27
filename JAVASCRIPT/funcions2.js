@@ -309,4 +309,35 @@
 // resultat = nombresPrimersFinsAN(n);
 // console.log("Els nombres primers des d'1 fins a " + n + " són: " + resultat);
 
-// 
+// 19.15.- Crea una funció que, donada una taula amb nombres, retorni quants primers hi ha dins la taula (fes servir la funció de l’exercici 19.13 per decidir si un número és o no primer).
+
+// let taula = [2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+
+// function esNombrePrimer(parametre1) {
+//     if (parametre1 <= 1) {
+//         return false; // Els nombres menors o iguals a 1 no són primers
+//     }
+//     for (let i = 2; i <= Math.sqrt(parametre1); i++) {
+//         if (parametre1 % i === 0) {
+//             return false; // Si és divisible per algun nombre, no és primer
+//         }
+//     }
+//     return true; // Si no és divisible per cap nombre, és primer
+// }
+
+// function comptarPrimers(taula) {
+//     let comptador = 0;
+//     for (let i = 0; i < taula.length; i++) {
+//         if (esNombrePrimer(taula[i])) {
+//             comptador++;
+//         }
+//     }
+//     return comptador;
+// }
+
+// let resultat;
+// resultat = comptarPrimers(taula);
+// console.log("Hi ha " + resultat + " nombres primers dins la taula.");
+
+// 19.16.- Crea una funció que, donada una cadena de caràcters tipus "abcdefghijklmn." acabada sempre en punt, retorni quantes a hi ha a la cadena (podem decidir que la cadena s’acaba quan arribem al punt o fer servir la propietat .length)
+
